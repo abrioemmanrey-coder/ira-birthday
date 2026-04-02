@@ -1,0 +1,99 @@
+// Birthday Website Code (Ira 💙)
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Ira 💙</title>
+<style>
+    body {
+        background-color: #0f172a;
+        color: #e2e8f0;
+        font-family: monospace;
+        text-align: center;
+        padding: 50px;
+    }
+    .box {
+        background: #020617;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 20px rgba(0,255,255,0.2);
+    }
+    input, button {
+        padding: 10px;
+        margin-top: 10px;
+        border: none;
+        border-radius: 5px;
+    }
+    button {
+        background-color: #22c55e;
+        color: white;
+        cursor: pointer;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="box">
+    <h2>🔒 Enter Password 🔒</h2>
+    <input type="text" id="password" placeholder="Enter here...">
+    <br>
+    <button onclick="checkPass()">Unlock</button>
+
+    <div id="content" style="display:none; margin-top:20px;"></div>
+</div>
+
+<script>
+let runCount = 0;
+
+function checkPass() {
+    let pass = document.getElementById("password").value.toLowerCase();
+    let content = document.getElementById("content");
+
+    if (pass === "ira") {
+        runCount++;
+
+        content.style.display = "block";
+        content.innerHTML = `
+        <p>Hi Ira, my babii and my only one baby girl in my life.</p>
+        <p>Sobrang thankful ako na nakilala kita.</p>
+
+        <p>Grabe yung tadhana natin HAHAHA<br>
+        Kahit gaano kalaki ang problemang dumadating,<br>
+        nandito pa rin tayo, lumalaban 💪</p>
+
+        <p>🎂 Happy 16th Birthday babii! 🎉<br>
+        Wish ko na matupad lahat ng pangarap mo,<br>
+        pati na rin yung deal natin HAHAHA 😆</p>
+
+        <p>Enjoy mo lang ang life mo palagi 💙<br>
+        Kapag may problema ka, nandito lang ako lagi para sayo.</p>
+
+        <p>Nagmamahal ako sayo ng tapat at buong puso 🫶🏻</p>
+
+        <p>🙏 Para sa future natin:<br>
+        Sineseryoso natin si Lord Jesus at si Father God.<br>
+        Lahat ng hinihiling natin, darating sa tamang panahon ✨</p>
+
+        <p>Huwag kang mag-alala,<br>
+        may nagpoprotekta sakin at sayo palagi 💙</p>
+
+        <p><b>I love you so muchh 💙💙</b></p>
+        `;
+
+        if (runCount >= 2) {
+            content.innerHTML += `
+            <p>🔒 Secret Message Unlocked 🔒</p>
+            <p>Mas mahal pa kita kaysa sa pinapakita ko 💙</p>
+            `;
+        }
+
+    } else {
+        alert("Wrong password ❌ Hint:future girlfriend ni emman");
+    }
+}
+</script>
+
+</body>
+      </html>
